@@ -7,11 +7,11 @@ correct direction key for go trials and not pressing anything for stop trials.
 
 ### Builder implementation:
 The sections that control the stop sound settings are found under
-	'go_feedback' -> "checkKeypress_go" -> ‘”Begin Routine”’
-	'go_feedback' -> "go_feedback_img"
+  - 'go_feedback' -> "checkKeypress_go" -> ‘”Begin Routine”’
+  - 'go_feedback' -> "go_feedback_img"
 for go trials and
-	'stop_feedback' -> "checkKeypress_stop" -> ‘”Begin Routine”’
-	'stop_feedback' -> "stop_feedback_img"
+  - 'stop_feedback' -> "checkKeypress_stop" -> ‘”Begin Routine”’
+  - 'stop_feedback' -> "stop_feedback_img"
 for stop trials.
 
 #### 'go_feedback' -> "checkKeypress_go" -> ‘”Begin Routine”’:

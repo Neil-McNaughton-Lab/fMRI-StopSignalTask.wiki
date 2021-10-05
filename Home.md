@@ -2,7 +2,7 @@
 Welcome to the fMRI-StopSignalTask wiki! This is the companion wiki for the Stop Signal Task (SST) written in PsychoPy for Niel McNorton’s lab in 2021 using the PsychoPy builder API. Its purpose is to illustrate where in the SST (Figures 1 (a) & (b)) the settings and code for each element of the flow chart (Figure 1 (c)) can be found. For information on the behaviour of the SST see the ReadMe of this repository or Appendix A. 
 
 [[https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/tree/main/doc/figures/fullsetup.png|alt=octocat]]
-<p align="center" style="font-size:10px">
+<p align="center" style="font-size:5px">
     Figure 1<br />  
     (a) The PsychoPy Builder interface. (b) An expanded flow chart map which 
     is shown in the Builder under the ‘Flow’ section. (c) The experimental 
@@ -16,8 +16,8 @@ been labelled 1 through to 7 respectively. These steps consist of:
     2. A subject attention focus circle
     3. Stimulus display
     4. Blank wait screen
-	5. Feedback display
-	6. Variable subject wait time
+    5. Feedback display
+    6. Variable subject wait time
 
 Additionally, I will also discuss the external functions (Subject GUI and sound 
 testing script) called prior to the sequence shown in Figure 1 and the 

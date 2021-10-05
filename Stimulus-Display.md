@@ -44,9 +44,12 @@ will play after the participant's SSD time has elapsed.
 I. The sections used to adjust the green focus circle are located under:
   - 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
   - 'go_stim' -> "green_go_polygon"
+
 for go trials and 
+
   - 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
   - 'stop_stim' -> "green_stop_polygon"
+
 for stop trials.
 
 #### 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’:
@@ -67,10 +70,13 @@ II. The sections used to adjust the stimulus arrows are located under:
   - 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’
   - 'Pre_Trial' -> "pre_trial_prep" -> ‘”Begin Routine”’
   - 'go_stim' -> "arrow_stim_go"
+
 for go trials and 
+
   - 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’
   - 'Pre_Trial' -> "pre_trial_prep" -> ‘”Begin Routine”’
   - 'stop_stim' -> "arrow_stim_stop"
+
 for stop trials.
 
 #### 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’:
@@ -101,8 +107,11 @@ settings such as font. Text size is included in 'SETTINGS' -> "user_settings"
 ### III Builder implementation:
 III. The section used to adjust the recording of participant's key presses are
   - 'go_stim' -> "gokey_resp"
+
 for go trials and 
+
   - 'stop_stim' -> "stopkey_resp"
+
 for stop trials.
 
 #### 'go_stim' -> "gokey_resp":

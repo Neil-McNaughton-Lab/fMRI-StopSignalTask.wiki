@@ -8,9 +8,9 @@ from 1 s and delaying the onset of the feedback by this duration.
 
 ### Builder implementation:
 The sections that control the stop sound settings are found under
-	'go_feedback' -> "checkKeypress_go" -> ‘”Begin Routine”’
+  - 'go_feedback' -> "checkKeypress_go" -> ‘”Begin Routine”’
 for go trials and
-	'stop_feedback' -> "checkKeypress_stop" -> ‘”Begin Routine”’
+  - 'stop_feedback' -> "checkKeypress_stop" -> ‘”Begin Routine”’
 for stop trials.
 
 #### 'go_feedback' -> "checkKeypress_go" -> ‘”Begin Routine”’:

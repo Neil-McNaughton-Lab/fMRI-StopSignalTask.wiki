@@ -18,4 +18,4 @@
 [Sec1p3]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Stimulus-Display
 [Sec1p4]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Inter-Stimulus-Interval
 [Sec1p5]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Feedback-Display
-[Sec1p6]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Variable-Inter-Trial-Interval/_edit
+[Sec1p6]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Variable-Inter-Trial-Interval

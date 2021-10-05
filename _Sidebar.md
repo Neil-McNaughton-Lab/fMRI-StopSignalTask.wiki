@@ -1,12 +1,15 @@
 # Wiki pages
 * [Home][home]
-  - [Section 1][Sec1]
+  - [Psychopy Builder Functions][Sec1]
     - [Task & Trial Preparation][Sec1p1]
     - [Focus Circle][Sec1p2]
     - [Stimulus Display][Sec1p3]
     - [Inter Stimulus Interval][Sec1p4]
     - [Feedback Display][Sec1p5]
     - [Variable Inter Trial Interval][Sec1p6]
+  - [Python Functions][Sec2]
+    - [S1][]
+    - [S2][]
   - [Appendix A][AppA]
 
 [home]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki

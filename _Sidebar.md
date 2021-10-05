@@ -14,6 +14,7 @@
 
 [home]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki
 [Sec1]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Section-1---Sequence-Elements
+[Sec2]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/External-Python-Functions
 [AppA]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Appendix-A---SST-task-overview
 
 [Sec1p1]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Sequence-Preparation

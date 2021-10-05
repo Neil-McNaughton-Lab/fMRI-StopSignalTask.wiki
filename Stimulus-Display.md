@@ -60,9 +60,9 @@ The properties menu for the "green_go_polygon" polygon object houses additional
 settings such as colour, screen position, and onset duration.
 
 #### 'stop_stim' -> "green_stop_polygon":
+
 The properties menu for the "green_stop_polygon" polygon object houses 
 additional settings such as colour, screen position, and onset duration.
----
 
 
 ### II Builder implementation:
@@ -101,7 +101,6 @@ settings such as font. Text size is included in 'SETTINGS' -> "user_settings"
 The properties menu for the "arrow_stim_stop" text object houses additional 
 settings such as font. Text size is included in 'SETTINGS' -> "user_settings" 
 -> ‘”Before Experiment”’ (see section 1.2 above).
----
 
 
 ### III Builder implementation:

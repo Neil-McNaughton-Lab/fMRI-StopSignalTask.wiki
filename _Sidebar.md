@@ -1,4 +1,4 @@
-# fMRI SST
+# Wiki pages
 * [Home][home]
   - [Section 1][Sec1]
   - [Appendix A][AppA]

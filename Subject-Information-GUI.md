@@ -26,7 +26,7 @@ load the sound settings interface, see section 2.2.
 ### Implementation:
 ##### PsychoPy:
 The section of code used to import the GUI into the SST is located under:
-	'SETTINGS' -> "ext_scripts" -> ‘”Before Experiment”’
+  - 'SETTINGS' -> "ext_scripts" -> ‘”Before Experiment”’
 
 #### Python script:
 The function where the Tkinter GUI is coded is found in 

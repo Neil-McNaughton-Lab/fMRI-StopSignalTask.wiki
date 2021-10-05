@@ -5,8 +5,8 @@ to the centre of the screen before the stimulus is displayed.
 
 ### Builder implementation:
 The sections used to adjust the focus circle are located under:
-	'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
-	'Standby' -> "focus_circle"
+  - 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
+  - 'Standby' -> "focus_circle"
 
 #### 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’:
 Under Stimulus and feedback images, this code block holds the user settings for 

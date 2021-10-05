@@ -9,7 +9,7 @@
     - [Variable Inter Trial Interval][Sec1p6]
   - [Python Functions][Sec2]
     - [Subject Information GUI][Sec2p1]
-    - [S2][]
+    - [Test Sound][Sec2p2]
   - [Appendix A][AppA]
 
 [home]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki
@@ -25,4 +25,4 @@
 [Sec1p6]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Variable-Inter-Trial-Interval
 
 [Sec2p1]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Subject-Information-GUI
-[Sec2p2]: 
+[Sec2p2]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Test-Sound-(PsychoPy-Script)

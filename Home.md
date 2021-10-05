@@ -26,7 +26,7 @@ been labelled 1 through to 7 respectively. These steps consist of:
 5. [Feedback display](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Feedback-Display)
 6. [Variable inter trial interval](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Variable-Inter-Trial-Interval)
 
-Additionally, I will also discuss the external functions (Subject GUI and sound testing script) called prior to the sequence shown in Figure 1 and the conditions file (which is used to determine the number of blocks in a task, the trail types present in each block, and the ratio of left to right arrows present in each block).
+Additionally, I will also discuss the external functions ([Subject GUI](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Subject-Information-GUI) and [sound testing script](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Test-Sound-(PsychoPy-Script))) called prior to the sequence shown in Figure 1 and the conditions file (which is used to determine the number of blocks in a task, the trail types present in each block, and the ratio of left to right arrows present in each block).
 
 ## Structuring:
 Finally, and of some import, is the structure naming convention I use in this document. The PsychoPy Builder structures tasks in three levels: Routines, Components, and Properties (see Figure 2). When referring to a specific level I will use the following syntax: 'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the standard folder path syntax to ensure uniqueness. A brief description of level is given below, but for our purposes you just need to know where they’re located in the Builder. 

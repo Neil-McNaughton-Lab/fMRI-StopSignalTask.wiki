@@ -1,7 +1,7 @@
 # ♥ The Stop Signal Task ♥
 Welcome to the fMRI-StopSignalTask wiki! This is the companion wiki for the Stop Signal Task (SST) written in PsychoPy for Niel McNorton’s lab in 2021 using the PsychoPy builder API. Its purpose is to illustrate where in the SST (Figures 1 (a) & (b)) the settings and code for each element of the flow chart (Figure 1 (c)) can be found. For information on the behaviour of the SST see the ReadMe of this repository or Appendix A. 
 
-[[https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/tree/main/doc/figures/fullsetup.png|alt=octocat]]
+![PsychoPy SST](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/tree/main/doc/figures/fullsetup.png?raw=true "PsychoPy SST")
 <p align="center" style="font-size:5px">
     Figure 1<br />  
     (a) The PsychoPy Builder interface. (b) An expanded flow chart map which 

@@ -32,11 +32,7 @@ conditions file (which is used to determine the number of blocks in a task,
 the trail types present in each block, and the ratio of left to right arrows 
 present in each block).
 
-Finally, and of some import, is the naming convention I use in this document.  
-The PsychoPy Builder structures tasks in three levels: Routines, Components, 
-and Properties (see Figure 2). A brief description of level is given below, 
-but for our purposes you just need to know where they’re located in the 
-Builder. 
+Finally, and of some import, is the structure naming convention I use in this document. The PsychoPy Builder structures tasks in three levels: Routines, Components, and Properties (see Figure 2). When referring to a specific level I will use the following syntax: 'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the standard folder path syntax to ensure uniqueness. A brief description of level is given below, but for our purposes you just need to know where they’re located in the Builder. 
 
 ------------------
 ![](https://raw.githubusercontent.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/main/doc/figures/builder_codeblock.png)
@@ -48,21 +44,14 @@ Builder.
 
 ------------------
 
-When referring to a specific level I will use the syntax: 
-'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the 
-standard folder path syntax to ensure uniqueness. 
+As above the syntax used when referring to a specific settings level in the PsychoPy Builder is: 'Routine' -> "Component" -> ‘”Property”’. 
 
 
-__Routine:__ 
-“An experiment consists of one or more Routines. A Routine might 
-specify the timing of events within a trial or the presentation of 
-instructions or feedback” (excerpt from the PsychoPy webpage). 
+* __Routine:__ 
+   “An experiment consists of one or more Routines. A Routine might specify the timing of events within a trial or the presentation of instructions or feedback” (excerpt from the PsychoPy webpage). 
 
-__Component:__
-“Routines in the Builder contain any number of components, which typically 
-define the parameters of a stimulus or an input/output device” (excerpt from 
-the PsychoPy webpage).
+* __Component:__
+  “Routines in the Builder contain any number of components, which typically define the parameters of a stimulus or an input/output device” excerpt from the PsychoPy webpage).
 
-__Property:__ 
-Properties are where the settings of a component are viewed and edited. 
-These are accessed by clicking on the component in the builder.
+* __Property:__ 
+  Properties are where the settings of a component are viewed and edited. These are accessed by clicking on the component in the builder.

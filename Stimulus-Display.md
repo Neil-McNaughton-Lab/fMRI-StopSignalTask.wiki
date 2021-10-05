@@ -7,14 +7,16 @@ participant's handedness (see Chapter 2, section 1).
 
 There are three notable sections in 'go_stim' and four in 'stop_stim'. These 
 are broken into:
-    I.   green focus circle
-    II.  arrow image
-    III. key press
-    IV.  stop_sound (exclusive to stop_stim)
+  - I.   green focus circle
+  - II.  arrow image
+  - III. key press
+  - IV.  stop_sound (exclusive to stop_stim)
+
 
 I: The green focus circle is simply a replica of the white focus circle from 2] 
 and serves as a visual que for the participant that they need to make a 
 response. 
+
 
 II: The arrow image is an on screen print of the correct response, `=>` or 
 `<=`. As was briefly mentioned in the ReadMe of this repository these arrows 
@@ -23,6 +25,7 @@ all blocks and trials. However, the ratio of `<=` to `=>` in each block depends
 on the `L2R_ratio` column of the `conditions.xlsx` file. If no `L2R_ratio` 
 column is present then the `BlockType` column is used with `practice` blocks to 
 *0.5* (or a *50:50* split) and stop blocks to a random ratio.
+
 
 III: From the moment the arrow stimuli appear PsychoPy will wait for a valid 
 keypress which will correspond to either *left* or *right*. Which keys are 
@@ -33,16 +36,17 @@ made the reaction time is recorded. This reaction time, *t_r*, is used (see
 section 1.4) to create an Inter-Stimulus Interval (ISI) between the arrow 
 stimuli and the feedback equal to *1* s *- t_r*.
 
+
 IV: If the trail presented to the subject is a stop trial then a stop sound
 will play after the participant's SSD time has elapsed.
 
 ### I Builder implementation:
 I. The sections used to adjust the green focus circle are located under:
-	'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
-	'go_stim' -> "green_go_polygon"
+  - 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
+  - 'go_stim' -> "green_go_polygon"
 for go trials and 
-	'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
-	'stop_stim' -> "green_stop_polygon"
+  - 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
+  - 'stop_stim' -> "green_stop_polygon"
 for stop trials.
 
 #### 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’:
@@ -60,13 +64,13 @@ additional settings such as colour, screen position, and onset duration.
 
 ### II Builder implementation:
 II. The sections used to adjust the stimulus arrows are located under:
-	'Instructions' -> "run_on_start" -> ‘”Before Experiment”’
-	'Pre_Trial' -> "pre_trial_prep" -> ‘”Begin Routine”’
-	'go_stim' -> "arrow_stim_go"
+  - 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’
+  - 'Pre_Trial' -> "pre_trial_prep" -> ‘”Begin Routine”’
+  - 'go_stim' -> "arrow_stim_go"
 for go trials and 
-	'Instructions' -> "run_on_start" -> ‘”Before Experiment”’
-	'Pre_Trial' -> "pre_trial_prep" -> ‘”Begin Routine”’
-	'stop_stim' -> "arrow_stim_stop"
+  - 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’
+  - 'Pre_Trial' -> "pre_trial_prep" -> ‘”Begin Routine”’
+  - 'stop_stim' -> "arrow_stim_stop"
 for stop trials.
 
 #### 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’:
@@ -96,9 +100,9 @@ settings such as font. Text size is included in 'SETTINGS' -> "user_settings"
 
 ### III Builder implementation:
 III. The section used to adjust the recording of participant's key presses are
-	'go_stim' -> "gokey_resp"
+  - 'go_stim' -> "gokey_resp"
 for go trials and 
-	'stop_stim' -> "stopkey_resp"
+  - 'stop_stim' -> "stopkey_resp"
 for stop trials.
 
 #### 'go_stim' -> "gokey_resp":
@@ -115,8 +119,8 @@ force the end of the Routine on a key press.
 
 ### IV Builder implementation:
 IV. The sections that control the stop sound settings are found under:
-	'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
-	'stop_stim' -> "stop_sound"
+  - 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
+  - 'stop_stim' -> "stop_sound"
 
 #### 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’:
 The default values for the frequency and volume of the stop signal sound are 

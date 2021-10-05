@@ -1,4 +1,4 @@
-#Focus Circle
+# Focus Circle
 ## Subject attention focus circle, 2]:
 The focus circle shown in Figure 1 (c) serves to draw the patient's attention 
 to the centre of the screen before the stimulus is displayed.

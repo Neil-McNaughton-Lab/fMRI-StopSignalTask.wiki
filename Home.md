@@ -19,12 +19,12 @@ Welcome to the fMRI-StopSignalTask wiki! This is the companion wiki for the Stop
 ## Task Steps:
 In Figure 1 (c) there are seven steps in a single loop of the task which have 
 been labelled 1 through to 7 respectively. These steps consist of: 
-1. Sequence preparation
-2. A subject attention focus circle
-3. Stimulus display
-4. Blank wait screen
-5. Feedback display
-6. Variable subject wait time
+1. [Sequence preparation](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Sequence-Preparation)
+2. [Subject attention focus circle](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Focus-Circle)
+3. [Stimulus display](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Stimulus-Display)
+4. [Variable inter stimulus interval](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Inter-Stimulus-Interval)
+5. [Feedback display](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Feedback-Display)
+6. [Variable inter trial interval](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Variable-Inter-Trial-Interval)
 
 Additionally, I will also discuss the external functions (Subject GUI and sound testing script) called prior to the sequence shown in Figure 1 and the conditions file (which is used to determine the number of blocks in a task, the trail types present in each block, and the ratio of left to right arrows present in each block).
 

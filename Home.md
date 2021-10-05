@@ -16,22 +16,19 @@ Welcome to the fMRI-StopSignalTask wiki! This is the companion wiki for the Stop
 
 ------------------
 
-
+## Task Steps:
 In Figure 1 (c) there are seven steps in a single loop of the task which have 
 been labelled 1 through to 7 respectively. These steps consist of: 
-    1. Sequence preparation
-    2. A subject attention focus circle
-    3. Stimulus display
-    4. Blank wait screen
-    5. Feedback display
-    6. Variable subject wait time
+1. Sequence preparation
+2. A subject attention focus circle
+3. Stimulus display
+4. Blank wait screen
+5. Feedback display
+6. Variable subject wait time
 
-Additionally, I will also discuss the external functions (Subject GUI and sound 
-testing script) called prior to the sequence shown in Figure 1 and the 
-conditions file (which is used to determine the number of blocks in a task, 
-the trail types present in each block, and the ratio of left to right arrows 
-present in each block).
+Additionally, I will also discuss the external functions (Subject GUI and sound testing script) called prior to the sequence shown in Figure 1 and the conditions file (which is used to determine the number of blocks in a task, the trail types present in each block, and the ratio of left to right arrows present in each block).
 
+## Structuring:
 Finally, and of some import, is the structure naming convention I use in this document. The PsychoPy Builder structures tasks in three levels: Routines, Components, and Properties (see Figure 2). When referring to a specific level I will use the following syntax: 'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the standard folder path syntax to ensure uniqueness. A brief description of level is given below, but for our purposes you just need to know where they’re located in the Builder. 
 
 ------------------

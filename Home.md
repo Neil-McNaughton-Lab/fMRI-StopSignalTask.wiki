@@ -3,13 +3,16 @@
 
 Welcome to the fMRI-StopSignalTask wiki! This is the companion wiki for the Stop Signal Task (SST) written in PsychoPy for Niel McNorton’s lab in 2021 using the PsychoPy builder API. Its purpose is to illustrate where in the SST (Figures 1 (a) & (b)) the settings and code for each element of the flow chart (Figure 1 (c)) can be found. For information on the behaviour of the SST see the ReadMe of this repository or Appendix A. 
 
-[![PsychoPy SST](fullsetup.png)](https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/tree/main/doc/figures/)
+------------------
+![](https://raw.githubusercontent.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/main/doc/figures/fullsetup.png)
 <p align="center" style="font-size:5px">
     Figure 1<br />  
     (a) The PsychoPy Builder interface. (b) An expanded flow chart map which 
     is shown in the Builder under the ‘Flow’ section. (c) The experimental 
     flow chart of the Stop Signal Task as the subject experiences it.
 </p>
+
+------------------
 
 
 In Figure 1 (c) there are seven steps in a single loop of the task which have 
@@ -35,12 +38,16 @@ Builder. When referring to a specific level I will use the syntax:
 'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the 
 standard folder path syntax to ensure uniqueness. 
 
-[[https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/tree/main/doc/figures/builder_codeblock.png|alt=octocat]]
+------------------
+![](https://raw.githubusercontent.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/main/doc/figures/builder_codeblock.png)
 <p align="center" style="font-size:10px">
     Figure 2<br />  
     An illustration of the location of the Routines, Components, and 
     Properties inside the PsychoPy Builder interface.
 </p>
+
+------------------
+
 
 __Routine:__ 
 “An experiment consists of one or more Routines. A Routine might 

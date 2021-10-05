@@ -60,7 +60,6 @@ The properties menu for the "green_go_polygon" polygon object houses additional
 settings such as colour, screen position, and onset duration.
 
 #### 'stop_stim' -> "green_stop_polygon":
-
 The properties menu for the "green_stop_polygon" polygon object houses 
 additional settings such as colour, screen position, and onset duration.
 
@@ -122,7 +121,6 @@ force the end of the Routine on a key press.
 The properties menu for the "stopkey_resp" key-press object houses 
 additional settings such as duration, allowed keys, and whether or not to 
 force the end of the Routine on a key press.
----
 
 
 ### IV Builder implementation:

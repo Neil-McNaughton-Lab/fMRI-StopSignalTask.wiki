@@ -11,13 +11,15 @@ multiple of ITIfactor. Additionally, the scaling factor, *λ*, is chosen via
 using *t(x) ∈ [0.5, 4]* s,  *ITIfactor = 125* ms, and, 
 *meanITItime = 1000* ms.
 
-
-![ISI values](doc/figures/ISIvalues.png?raw=true "ISI values")
-<p align="center">
+------------------
+![](https://raw.githubusercontent.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/main/doc/figures/ISIvalues.png)
+<p align="center" style="font-size:5px">
     Figure 3<br />  
     A “typical” sample set of the logarithmic function used to determine our 
     variable ITI times (*100,000* samples).
 </p>
+
+------------------
 
 ### Builder implementation:
 The sections of code used to sample and implement said samples are located under:

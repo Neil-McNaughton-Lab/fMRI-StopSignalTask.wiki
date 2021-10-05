@@ -1,0 +1,56 @@
+# ♥ The Stop Signal Task ♥
+Welcome to the fMRI-StopSignalTask wiki! This is the companion wiki for the Stop Signal Task (SST) written in PsychoPy for Niel McNorton’s lab in 2021 using the PsychoPy builder API. Its purpose is to illustrate where in the SST (Figures 1 (a) & (b)) the settings and code for each element of the flow chart (Figure 1 (c)) can be found. For information on the behaviour of the SST see the ReadMe of this repository or Appendix A. 
+https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask
+[[https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/doc/figures/fullsetup.png|alt=SSTflowchart]]
+
+<p align="center" style="font-size:10px">
+    Figure 1<br />  
+    (a) The PsychoPy Builder interface. (b) An expanded flow chart map which 
+    is shown in the Builder under the ‘Flow’ section. (c) The experimental 
+    flow chart of the Stop Signal Task as the subject experiences it.
+</p>
+
+
+In Figure 1 (c) there are seven steps in a single loop of the task which have 
+been labelled 1 through to 7 respectively. These steps consist of: 
+    1. Sequence preparation
+    2. A subject attention focus circle
+    3. Stimulus display
+    4. Blank wait screen
+	5. Feedback display
+	6. Variable subject wait time
+
+Additionally, I will also discuss the external functions (Subject GUI and sound 
+testing script) called prior to the sequence shown in Figure 1 and the 
+conditions file (which is used to determine the number of blocks in a task, 
+the trail types present in each block, and the ratio of left to right arrows 
+present in each block).
+
+Finally, and of some import, is the naming convention I use in this document.  
+The PsychoPy Builder structures tasks in three levels: Routines, Components, 
+and Properties (see Figure 2). A brief description of level is given below, 
+but for our purposes you just need to know where they’re located in the 
+Builder. When referring to a specific level I will use the syntax: 
+'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the 
+standard folder path syntax to ensure uniqueness. 
+
+[[https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/doc/figures/builder_codeblock.png|alt=PsychoPySST]]
+<p align="center" style="font-size:10px">
+    Figure 2<br />  
+    An illustration of the location of the Routines, Components, and 
+    Properties inside the PsychoPy Builder interface.
+</p>
+
+__Routine:__ 
+“An experiment consists of one or more Routines. A Routine might 
+specify the timing of events within a trial or the presentation of 
+instructions or feedback” (excerpt from the PsychoPy webpage). 
+
+__Component:__
+“Routines in the Builder contain any number of components, which typically 
+define the parameters of a stimulus or an input/output device” (excerpt from 
+the PsychoPy webpage).
+
+__Property:__ 
+Properties are where the settings of a component are viewed and edited. 
+These are accessed by clicking on the component in the builder.

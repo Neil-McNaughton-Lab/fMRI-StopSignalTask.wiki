@@ -8,7 +8,7 @@
     - [Feedback Display][Sec1p5]
     - [Variable Inter Trial Interval][Sec1p6]
   - [Python Functions][Sec2]
-    - [S1][]
+    - [Subject Information GUI][Sec2p1]
     - [S2][]
   - [Appendix A][AppA]
 
@@ -23,3 +23,6 @@
 [Sec1p4]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Inter-Stimulus-Interval
 [Sec1p5]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Feedback-Display
 [Sec1p6]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Variable-Inter-Trial-Interval
+
+[Sec2p1]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Subject-Information-GUI
+[Sec2p2]: 

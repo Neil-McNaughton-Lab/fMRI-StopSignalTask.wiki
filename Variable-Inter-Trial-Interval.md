@@ -23,10 +23,10 @@ using *t(x) ∈ [0.5, 4]* s,  *ITIfactor = 125* ms, and,
 
 ### Builder implementation:
 The sections of code used to sample and implement said samples are located under:
-	'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
-	'Instructions' -> "run_on_start" -> ‘”Before Experiment”’ 
-	'Pre_Trial' -> "pre_trial_stim”  -> ‘”Begin Routine”’
-	'ITI' -> "blank_ITI_stim"
+  - 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
+  - 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’ 
+  - 'Pre_Trial' -> "pre_trial_stim”  -> ‘”Begin Routine”’
+  - 'ITI' -> "blank_ITI_stim"
 
 #### 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’:
 Under Inter-Stimulus Interval settings, this code block holds the user 

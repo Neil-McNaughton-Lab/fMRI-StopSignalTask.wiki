@@ -2,11 +2,11 @@
 ## 1.1 Pre-trial & pre-block processing 1]:
 Before each trial, and each block of trials, there are some things which aren't
 shown in Figure 1 that need to be determined, such as:
-    I.   Counters
-    II.  Preparing stop signal delay (SSD) staircases    
-    III. Average participant reaction time
-    IV.  Choosing display messages
-    V.   Pre-block start countdown
+  - I.   Counters
+  - II.  Preparing stop signal delay (SSD) staircases    
+  - III. Average participant reaction time
+  - IV.  Choosing display messages
+  - V.   Pre-block start countdown
 
 ### I. Counters:
 There are two counters used by various other code blocks within the SST 
@@ -39,8 +39,8 @@ answers a stop trail correctly and decreasing it if they answer incorrectly
 
 #### Builder implementation:
 The sections used to for SSDs are located under:
-	'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
-	'Rest_Period' -> "block_prep" -> ‘”Begin Routine”’
+  - 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’
+  - 'Rest_Period' -> "block_prep" -> ‘”Begin Routine”’
 
 ##### 'SETTINGS' -> "user_settings" -> ‘”Before Experiment”’:
 The constants under `# SSD settings ` hold the settings used for defining a 
@@ -60,9 +60,9 @@ recent 16 go-trials.
 
 #### Builder implementation:
 The storage of the averages and subsequent averaging are located under:
-	'Instructions' -> "run_on_start" -> ‘”Before Experiment”’
-	'go_feedback' -> "checkKeypress_go" -> ‘”Begin Routine”’
-	'Rest_Period' -> "block_prep" -> ‘”Begin Routine”’
+  - 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’
+  - 'go_feedback' -> "checkKeypress_go" -> ‘”Begin Routine”’
+  - 'Rest_Period' -> "block_prep" -> ‘”Begin Routine”’
 
 ##### 'Instructions' -> "run_on_start" -> ‘”Before Experiment”’:
 The section of code under `## Generate necessary variables for...` is used 
@@ -73,8 +73,7 @@ Every time a go-trial occurs the participant’s reaction time is recorded and
 stored into the `goRTs` array under `# Store reaction time for SSD computation`.
 
 ##### 'Rest_Period' -> "block_prep" -> ‘”Begin Routine”’:
-The averaging of the 16 most recent go-trial reaction times is found under 
-`## Average the subject's last 16 RT's`.
+The averaging of the 16 most recent go-trial reaction times is found under `## Average the subject's last 16 RT's`.
 
 
 
@@ -84,9 +83,9 @@ participant know what is happening during the experiment.
 
 #### Builder implementation:
 These messages are found and implemented under:
-	'Rest_Period' -> "block_prep" -> ‘”Before Experiment”’
-	'Rest_Period' -> "block_prep" -> ‘”Begin Routine”’
-	'Wait4Celeritas' -> "wait_message"
+  - 'Rest_Period' -> "block_prep" -> ‘”Before Experiment”’
+  - 'Rest_Period' -> "block_prep" -> ‘”Begin Routine”’
+  - 'Wait4Celeritas' -> "wait_message"
 
 ##### 'Rest_Period' -> "block_prep" -> ‘”Before Experiment”’:
 This is where the constant strings containing each message for the participant 

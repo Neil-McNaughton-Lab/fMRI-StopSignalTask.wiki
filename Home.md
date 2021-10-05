@@ -36,9 +36,7 @@ Finally, and of some import, is the naming convention I use in this document.
 The PsychoPy Builder structures tasks in three levels: Routines, Components, 
 and Properties (see Figure 2). A brief description of level is given below, 
 but for our purposes you just need to know where they’re located in the 
-Builder. When referring to a specific level I will use the syntax: 
-'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the 
-standard folder path syntax to ensure uniqueness. 
+Builder. 
 
 ------------------
 ![](https://raw.githubusercontent.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/main/doc/figures/builder_codeblock.png)
@@ -49,6 +47,10 @@ standard folder path syntax to ensure uniqueness.
 </p>
 
 ------------------
+
+When referring to a specific level I will use the syntax: 
+'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the 
+standard folder path syntax to ensure uniqueness. 
 
 
 __Routine:__ 

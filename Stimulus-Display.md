@@ -83,7 +83,7 @@ Under `# Call trial arrow` the current trial's arrow is called from the arrows
 stored in `direction` using the `current_trial` counter (which keeps track of 
 the total number of elapsed trials).
 
-Additionally, this code block is also where whether or not the next trial is a 
+Additionally, this code block is where whether or not the next trial is a 
 Go trial or a Stop trial is determined (under: `# Check go/stop trial`).
 
 #### 'go_stim' -> "arrow_stim_go":

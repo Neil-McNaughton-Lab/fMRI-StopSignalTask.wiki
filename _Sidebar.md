@@ -13,7 +13,7 @@
   - [Appendix A][AppA]
 
 [home]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki
-[Sec1]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Section-1---Sequence-Elements
+[Sec1]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Psychopy-Builder-Functions
 [Sec2]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/External-Python-Functions
 [AppA]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Appendix-A---SST-task-overview
 

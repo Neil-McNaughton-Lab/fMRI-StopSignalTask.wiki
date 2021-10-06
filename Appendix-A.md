@@ -1,4 +1,5 @@
-## Appendix A - SST task overview
+# Appendix A
+## SST task overview
 As is standard with SSTs this task can be broken into two types of trials: 
 go trials and stop trials. A single go trial our SST consists of the 
 following steps: a variable inter-trial interval (ITI), a 0.5 s attention 

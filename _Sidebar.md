@@ -15,7 +15,7 @@
 [home]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki
 [Sec1]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Psychopy-Builder-Functions
 [Sec2]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/External-Python-Functions
-[AppA]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Appendix-A---SST-task-overview
+[AppA]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Appendix-A
 
 [Sec1p1]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Sequence-Preparation
 [Sec1p2]: https://github.com/Neil-McNaughton-Lab/fMRI-StopSignalTask/wiki/Focus-Circle

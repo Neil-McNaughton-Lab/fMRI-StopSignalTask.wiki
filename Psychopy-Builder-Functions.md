@@ -1,3 +1,4 @@
+# Psychopy Builder Functions
 There are seven steps in a single loop of the Stop Signal Task (SST) which have been labelled 1 through to 7 respectively. These steps, also shown in Figure 1 below, consist of: 
 1. Sequence preparation
 2. Subject attention focus circle

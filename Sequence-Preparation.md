@@ -1,4 +1,4 @@
-# Sequence preparation
+# Task & Trial Preparation
 ## 1.1 Pre-trial & pre-block processing 1]:
 Before each trial, and each block of trials, there are some things which aren't
 shown in Figure 1 that need to be determined, such as:
